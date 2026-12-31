@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1423744,
-    "path": "\\\\?\\C:\\github\\eco-intent\\casuarina-cunninghamiana\\dist\\casuarina-cunninghamiana.10d",
+    "path": "\\/?/<workspace>/eco-intent/casuarina-cunninghamiana/dist/casuarina-cunninghamiana.10d",
     "sha256": "34c92ef9891e24febf3571e04b263f5b860d9eb0e8bd1dbf87347864a7b02153"
   },
   "textures": {

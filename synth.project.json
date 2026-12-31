@@ -3,7 +3,7 @@
   "name": "casuarina-cunninghamiana",
   "domain": "biosphere",
   "work_packet": "TW-25",
-  "entity_iri": "https://ecopunk.org/entity/taxa/casuarina-cunninghamiana",
+  "entity_iri": "https://ns.civics.au/ecopunk/entity/taxa/casuarina-cunninghamiana",
   "entry_source": "source/casuarina-cunninghamiana.vibe",
   "actuation_source": "source/actuation.vibe",
   "manifest": "manifest.q42.yaml",

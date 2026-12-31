@@ -1,6 +1,13 @@
-@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dct: <http://purl.org/dc/terms/> .
+@prefix q42: <https://ns.civics.au/schema/q42#> .
+@prefix taxon: <https://ns.civics.au/entity/taxa/> .
 
-<https://ecopunk.org/entity/taxa/casuarina-cunninghamiana> a eco:WoodyCanopySpecimen ;
-    dct:title "Casuarina cunninghamiana (River oak)" ;
-    eco:primaryTaxon <https://ecopunk.org/entity/taxa/casuarina-cunninghamiana#taxon> .
+taxon:casuarina-cunninghamiana-package
+    a dcat:Dataset, q42:PackageIndex ;
+    dct:title "Casuarina cunninghamiana Miq. Package Index"@en ;
+    dct:subject taxon:casuarina-cunninghamiana ;
+    q42:bundlePath "dist/casuarina-cunninghamiana.hmc" ;
+    q42:primaryContainer "dist/casuarina-cunninghamiana-pbr.10d" ;
+    q42:impostorAtlas "dist/casuarina-cunninghamiana.impo" ;
+    q42:humanReviewStatus "PENDING_HUMAN_REVIEW" .

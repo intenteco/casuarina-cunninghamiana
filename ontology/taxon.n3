@@ -1,21 +1,15 @@
-@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
 @prefix dct: <http://purl.org/dc/terms/> .
-@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
-@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix q42: <https://ns.civics.au/schema/q42#> .
+@prefix eco: <https://ns.civics.au/ontology/biosphere#> .
+@prefix taxon: <https://ns.civics.au/entity/taxa/> .
 
-<https://ecopunk.org/entity/taxa/casuarina-cunninghamiana> a eco:WoodyCanopySpecimen ;
-    dct:title "Casuarina cunninghamiana (River oak)" ;
-    dwc:scientificName "Casuarina cunninghamiana" ;
-    dwc:vernacularName "River oak" ;
-    dwc:order "Fagales" ;
-    dwc:family "Casuarinaceae" ;
-    eco:adultHeightM "25.0"^^xsd:decimal ;
-    eco:canopyWidthM "10.0"^^xsd:decimal ;
-    eco:rootDepthM "4.0"^^xsd:decimal ;
-    eco:groundContact "y_0" ;
-    eco:swayHz "0.36"^^xsd:decimal ;
-    eco:nonViolent true ;
-    eco:hasSocket <https://ecopunk.org/entity/taxa/casuarina-cunninghamiana#socket_perch> ;
-    eco:hasSocket <https://ecopunk.org/entity/taxa/casuarina-cunninghamiana#socket_blossom> ;
-    eco:hasSocket <https://ecopunk.org/entity/taxa/casuarina-cunninghamiana#socket_root> ;
-    eco:hasSocket <https://ecopunk.org/entity/taxa/casuarina-cunninghamiana#socket_inspect> .
+taxon:casuarina-cunninghamiana
+    a eco:TaxonEmbodiment, q42:HypermediaAssetManifest ;
+    dct:title "Casuarina cunninghamiana Miq."@en ;
+    dct:creator "Timothy Charles Holborn" ;
+    dct:license <https://creativecommons.org/licenses/by-nc-nd/4.0/> ;
+    q42:domainGuild "flora" ;
+    q42:extentX "11.9175" ;
+    q42:extentY "23.9477" ;
+    q42:extentZ "12.2293" ;
+    q42:humanReviewStatus "PENDING_HUMAN_REVIEW" .
