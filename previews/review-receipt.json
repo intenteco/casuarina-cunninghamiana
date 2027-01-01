@@ -2,26 +2,26 @@
   "projection": {
     "active_harmonic_order": 12,
     "bounds_max": [
-      4.634439945220947,
-      22.93324089050293,
-      4.54256010055542
+      4.633927345275879,
+      22.934228897094727,
+      4.542113780975342
     ],
     "bounds_min": [
-      -4.633840084075928,
-      0.0,
-      -4.4842400550842285
+      -4.633816242218018,
+      -0.000641787308268249,
+      -4.482296466827393
     ],
     "camera_aspect": 1.0,
-    "camera_distance": 37.155250549316406,
+    "camera_distance": 37.15583419799805,
     "camera_fit_margin": 1.0800000429153442,
     "camera_target": [
-      0.0002999305725097656,
-      11.466620445251465,
-      0.029160022735595703
+      0.00005555152893066406,
+      11.46679401397705,
+      0.02990865707397461
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
-    "holo_segment_count": 36,
+    "holo_segment_count": 32,
     "lighting": {
       "ambient_intensity": 0.44999998807907104,
       "clear_color": [
@@ -44,80 +44,80 @@
     },
     "materials": "canonical-MAT1",
     "normals": "authored",
-    "requested_camera_distance": 37.155250549316406,
+    "requested_camera_distance": 37.15583419799805,
     "screen_space_ao_available": true,
     "screen_space_ao_radius_m": 0.05000000074505806,
     "screen_space_ao_samples": 12,
     "screen_space_ao_strength": 0.75,
     "shadows_available": true,
-    "tangents": "absent-renderer-derived",
-    "texture_coordinates": "absent",
-    "triangle_count": 106528,
-    "vertex_count": 53886,
+    "tangents": "authored",
+    "texture_coordinates": "authored-UV01",
+    "triangle_count": 8984,
+    "vertex_count": 5114,
     "vertical_tan_half_fov": 0.4142135679721832
   },
   "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 1423744,
-    "path": "\\/?/<workspace>/eco-intent/casuarina-cunninghamiana/dist/casuarina-cunninghamiana.10d",
-    "sha256": "34c92ef9891e24febf3571e04b263f5b860d9eb0e8bd1dbf87347864a7b02153"
+    "bytes": 1377152,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\casuarina-cunninghamiana\\subd\\export\\casuarina-cunninghamiana-pbr.10d",
+    "sha256": "1752611729eb78644dabe077728bc174110fc6522d2c0b8b278e8a269d0c9d19"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 140592,
-      "camera_distance_applied": 37.155250549316406,
-      "camera_distance_requested": 37.155250549316406,
+      "bytes": 4746693,
+      "camera_distance_applied": 37.15583419799805,
+      "camera_distance_requested": 37.15583419799805,
       "camera_pitch": 0.2800000011920929,
       "camera_target": [
-        0.0002999305725097656,
-        11.466620445251465,
-        0.029160022735595703
+        0.00005555152893066406,
+        11.46679401397705,
+        0.02990865707397461
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "06ff4e0133bcfd44c3ce68f09f418e73747c9311d9b5203d00d402237486c08d",
+      "sha256": "f15c13f1c01c4314d073cc4a0585bcc9645fb3d036cd6a62b73653e14cf445b7",
       "width": 2048
     },
     {
-      "bytes": 141234,
-      "camera_distance_applied": 37.155250549316406,
-      "camera_distance_requested": 37.155250549316406,
+      "bytes": 4746784,
+      "camera_distance_applied": 37.15583419799805,
+      "camera_distance_requested": 37.15583419799805,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
-        0.0002999305725097656,
-        11.466620445251465,
-        0.029160022735595703
+        0.00005555152893066406,
+        11.46679401397705,
+        0.02990865707397461
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "c578ee1b5178a25941022476605f3ae8e0c988f479920a526d12e73e69809794",
+      "sha256": "a2cc073c28d46992eeabb80782447a6b3ed82fdf530dc96f55daecee34478557",
       "width": 2048
     },
     {
-      "bytes": 147759,
-      "camera_distance_applied": 37.155250549316406,
-      "camera_distance_requested": 37.155250549316406,
+      "bytes": 4749065,
+      "camera_distance_applied": 37.15583419799805,
+      "camera_distance_requested": 37.15583419799805,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
-        0.0002999305725097656,
-        11.466620445251465,
-        0.029160022735595703
+        0.00005555152893066406,
+        11.46679401397705,
+        0.02990865707397461
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "7a9851fbaf58a59799bcbebef7a835ac939a1fea6fde2e142d4b6d4fe639fee4",
+      "sha256": "69718ed4df2e84452f5e562ae767427ae6660cc29aac86187641ad561ca268b8",
       "width": 2048
     }
-  ],
-  "work_packet": "TW-25",
-  "slug": "casuarina-cunninghamiana",
-  "inspected_by_generator": false
+  ]
 }
