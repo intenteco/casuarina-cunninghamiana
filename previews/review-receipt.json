@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 291136,
-    "path": "\\\\?\\C:\\github\\eco-intent\\casuarina-cunninghamiana\\dist\\casuarina-cunninghamiana-pbr.10d",
+    "path": "dist/casuarina-cunninghamiana-pbr.10d",
     "sha256": "cf0930f587ced2e5419d29461355a90485bba5868b71d36e1b36a7577b9989d6"
   },
   "textures": {
     "asset_key": "outputs/casuarina-cunninghamiana-archetype.enriched.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\eco-intent\\casuarina-cunninghamiana\\dist\\casuarina-cunninghamiana.hmc",
+    "hmc_path": "dist/casuarina-cunninghamiana.hmc",
     "hmc_sha256": "d1cc8a12de965a7c652a4916d4e3fd17095b4dfd1afd614943b395657401fdb9",
     "requested": 6,
     "resident": 6
